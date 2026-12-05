@@ -1,61 +1,56 @@
 {
- "quando": "2026-12-05T00:36",
+ "quando": "2026-12-05T09:45",
  "fonte": "PurpleAir (rede Selva/UEA)",
  "M": {
   "Anamã": {
-   "pm": 3.7,
+   "pm": 26.0,
    "n": 1,
-   "nivel": "Boa"
+   "nivel": "Moderada"
   },
   "Autazes": {
-   "pm": 99.8,
+   "pm": 37.9,
    "n": 1,
-   "nivel": "Muito Ruim"
+   "nivel": "Moderada"
   },
   "Barcelos": {
-   "pm": 7.3,
+   "pm": 3.6,
    "n": 1,
    "nivel": "Boa"
   },
   "Barreirinha": {
-   "pm": 171.2,
+   "pm": 122.8,
    "n": 1,
-   "nivel": "Péssimo"
+   "nivel": "Muito Ruim"
   },
-  "Boca do Acre": {
-   "pm": 23.0,
-   "n": 2,
-   "nivel": "Boa"
+  "Boa Vista do Ramos": {
+   "pm": 94.5,
+   "n": 1,
+   "nivel": "Muito Ruim"
   },
   "Borba": {
-   "pm": 42.1,
+   "pm": 19.5,
    "n": 1,
-   "nivel": "Moderada"
+   "nivel": "Boa"
   },
   "Canutama": {
-   "pm": 3.9,
+   "pm": 14.0,
    "n": 1,
    "nivel": "Boa"
   },
   "Carauari": {
-   "pm": 5.8,
+   "pm": 6.7,
    "n": 1,
    "nivel": "Boa"
   },
   "Careiro": {
-   "pm": 18.3,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Careiro da Várzea": {
-   "pm": 25.5,
+   "pm": 38.3,
    "n": 1,
    "nivel": "Moderada"
   },
-  "Coari": {
-   "pm": 10.3,
+  "Careiro da Várzea": {
+   "pm": 58.3,
    "n": 1,
-   "nivel": "Boa"
+   "nivel": "Ruim"
   },
   "Guajará": {
    "pm": 0.1,
@@ -63,127 +58,132 @@
    "nivel": "Boa"
   },
   "Humaitá": {
-   "pm": 32.2,
+   "pm": 32.8,
    "n": 2,
    "nivel": "Moderada"
   },
   "Ipixuna": {
-   "pm": 1.8,
+   "pm": 0.6,
    "n": 1,
    "nivel": "Boa"
   },
   "Iranduba": {
-   "pm": 11.9,
+   "pm": 26.0,
    "n": 1,
-   "nivel": "Boa"
+   "nivel": "Moderada"
   },
   "Itacoatiara": {
-   "pm": 119.0,
+   "pm": 31.7,
+   "n": 1,
+   "nivel": "Moderada"
+  },
+  "Itapiranga": {
+   "pm": 87.1,
    "n": 1,
    "nivel": "Muito Ruim"
   },
-  "Itapiranga": {
-   "pm": 180.4,
-   "n": 1,
-   "nivel": "Péssimo"
-  },
   "Lábrea": {
-   "pm": 11.0,
+   "pm": 34.2,
    "n": 1,
-   "nivel": "Boa"
-  },
-  "Manaquiri": {
-   "pm": 15.6,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Manaus": {
-   "pm": 31.2,
-   "n": 12,
    "nivel": "Moderada"
   },
+  "Manaquiri": {
+   "pm": 44.5,
+   "n": 1,
+   "nivel": "Moderada"
+  },
+  "Manaus": {
+   "pm": 74.3,
+   "n": 11,
+   "nivel": "Ruim"
+  },
   "Manicoré": {
-   "pm": 36.0,
+   "pm": 46.6,
    "n": 2,
    "nivel": "Moderada"
   },
   "Maraã": {
-   "pm": 3.8,
+   "pm": 4.9,
    "n": 1,
    "nivel": "Boa"
   },
   "Maués": {
-   "pm": 104.1,
+   "pm": 46.4,
    "n": 2,
-   "nivel": "Muito Ruim"
+   "nivel": "Moderada"
   },
   "Nhamundá": {
-   "pm": 152.6,
+   "pm": 33.2,
    "n": 1,
-   "nivel": "Péssimo"
-  },
-  "Novo Airão": {
-   "pm": 18.2,
-   "n": 1,
-   "nivel": "Boa"
+   "nivel": "Moderada"
   },
   "Novo Aripuanã": {
-   "pm": 54.0,
+   "pm": 31.9,
    "n": 1,
-   "nivel": "Ruim"
+   "nivel": "Moderada"
   },
   "Parintins": {
-   "pm": 237.4,
+   "pm": 177.0,
    "n": 3,
    "nivel": "Péssimo"
   },
   "Pauini": {
-   "pm": 2.5,
+   "pm": 7.8,
    "n": 1,
    "nivel": "Boa"
   },
   "Presidente Figueiredo": {
-   "pm": 13.6,
+   "pm": 45.0,
    "n": 1,
-   "nivel": "Boa"
+   "nivel": "Moderada"
   },
   "Rio Preto da Eva": {
-   "pm": 21.0,
+   "pm": 55.0,
+   "n": 1,
+   "nivel": "Ruim"
+  },
+  "Santa Isabel do Rio Negro": {
+   "pm": 0.1,
    "n": 1,
    "nivel": "Boa"
   },
   "Santo Antônio do Içá": {
-   "pm": 13.6,
+   "pm": 1.3,
    "n": 1,
    "nivel": "Boa"
   },
   "Silves": {
-   "pm": 150.9,
+   "pm": 16.2,
    "n": 2,
-   "nivel": "Péssimo"
+   "nivel": "Boa"
   },
   "São Gabriel da Cachoeira": {
-   "pm": 5.8,
+   "pm": 6.7,
    "n": 1,
    "nivel": "Boa"
   },
   "São Sebastião do Uatumã": {
-   "pm": 85.9,
+   "pm": 30.9,
    "n": 3,
-   "nivel": "Muito Ruim"
+   "nivel": "Moderada"
   },
   "Tabatinga": {
-   "pm": 14.1,
+   "pm": 3.2,
    "n": 1,
    "nivel": "Boa"
   },
   "Tapauá": {
-   "pm": 15.1,
+   "pm": 39.6,
+   "n": 1,
+   "nivel": "Moderada"
+  },
+  "Tefé": {
+   "pm": 9.2,
    "n": 1,
    "nivel": "Boa"
   },
   "Uarini": {
-   "pm": 6.9,
+   "pm": 15.1,
    "n": 1,
    "nivel": "Boa"
   }
