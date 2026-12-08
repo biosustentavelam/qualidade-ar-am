@@ -1,179 +1,174 @@
 {
- "quando": "2026-12-07T19:50",
+ "quando": "2026-12-08T05:44",
  "fonte": "PurpleAir (rede Selva/UEA)",
  "M": {
   "Autazes": {
-   "pm": 21.6,
+   "pm": 16.8,
    "n": 1,
    "nivel": "Boa"
   },
   "Barcelos": {
-   "pm": 5.6,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Barreirinha": {
-   "pm": 36.0,
-   "n": 1,
-   "nivel": "Moderada"
-  },
-  "Boca do Acre": {
-   "pm": 53.5,
-   "n": 2,
-   "nivel": "Ruim"
-  },
-  "Canutama": {
-   "pm": 4.6,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Carauari": {
-   "pm": 1.0,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Careiro": {
-   "pm": 14.4,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Careiro da Várzea": {
-   "pm": 5.7,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Coari": {
-   "pm": 4.9,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Guajará": {
-   "pm": 3.3,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Humaitá": {
-   "pm": 12.8,
-   "n": 2,
-   "nivel": "Boa"
-  },
-  "Ipixuna": {
-   "pm": 2.4,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Itacoatiara": {
-   "pm": 18.9,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Itapiranga": {
-   "pm": 61.1,
-   "n": 1,
-   "nivel": "Ruim"
-  },
-  "Lábrea": {
-   "pm": 25.4,
-   "n": 1,
-   "nivel": "Moderada"
-  },
-  "Manaquiri": {
-   "pm": 3.5,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Manaus": {
-   "pm": 8.0,
-   "n": 10,
-   "nivel": "Boa"
-  },
-  "Manicoré": {
-   "pm": 14.9,
-   "n": 2,
-   "nivel": "Boa"
-  },
-  "Maraã": {
    "pm": 2.7,
    "n": 1,
    "nivel": "Boa"
   },
-  "Maués": {
-   "pm": 16.8,
-   "n": 2,
-   "nivel": "Boa"
-  },
-  "Nhamundá": {
-   "pm": 32.1,
-   "n": 1,
-   "nivel": "Moderada"
-  },
-  "Novo Airão": {
-   "pm": 2.2,
-   "n": 2,
-   "nivel": "Boa"
-  },
-  "Novo Aripuanã": {
-   "pm": 6.5,
+  "Barreirinha": {
+   "pm": 23.3,
    "n": 1,
    "nivel": "Boa"
   },
-  "Parintins": {
-   "pm": 33.3,
-   "n": 3,
+  "Boca do Acre": {
+   "pm": 47.6,
+   "n": 2,
    "nivel": "Moderada"
   },
-  "Pauini": {
+  "Canutama": {
    "pm": 2.5,
    "n": 1,
    "nivel": "Boa"
   },
-  "Presidente Figueiredo": {
-   "pm": 1.6,
+  "Carauari": {
+   "pm": 2.3,
    "n": 1,
    "nivel": "Boa"
   },
-  "Santa Isabel do Rio Negro": {
-   "pm": 0.1,
+  "Careiro": {
+   "pm": 7.4,
    "n": 1,
    "nivel": "Boa"
   },
-  "Santo Antônio do Içá": {
-   "pm": 38.4,
-   "n": 1,
-   "nivel": "Moderada"
-  },
-  "Silves": {
-   "pm": 11.1,
+  "Careiro da Várzea": {
+   "pm": 5.3,
    "n": 1,
    "nivel": "Boa"
   },
-  "São Gabriel da Cachoeira": {
+  "Coari": {
+   "pm": 0.7,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Guajará": {
+   "pm": 1.7,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Humaitá": {
+   "pm": 11.0,
+   "n": 2,
+   "nivel": "Boa"
+  },
+  "Ipixuna": {
+   "pm": 5.1,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Itacoatiara": {
+   "pm": 11.6,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Itapiranga": {
+   "pm": 11.5,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Lábrea": {
+   "pm": 5.8,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Manaquiri": {
+   "pm": 4.0,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Manaus": {
+   "pm": 15.3,
+   "n": 9,
+   "nivel": "Boa"
+  },
+  "Manicoré": {
+   "pm": 5.2,
+   "n": 2,
+   "nivel": "Boa"
+  },
+  "Maraã": {
    "pm": 0.6,
    "n": 1,
    "nivel": "Boa"
   },
+  "Maués": {
+   "pm": 11.8,
+   "n": 2,
+   "nivel": "Boa"
+  },
+  "Nhamundá": {
+   "pm": 29.5,
+   "n": 1,
+   "nivel": "Moderada"
+  },
+  "Novo Airão": {
+   "pm": 0.2,
+   "n": 2,
+   "nivel": "Boa"
+  },
+  "Novo Aripuanã": {
+   "pm": 9.8,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Parintins": {
+   "pm": 14.1,
+   "n": 3,
+   "nivel": "Boa"
+  },
+  "Pauini": {
+   "pm": 5.4,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Presidente Figueiredo": {
+   "pm": 0.5,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Santo Antônio do Içá": {
+   "pm": 2.7,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Silves": {
+   "pm": 9.1,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "São Gabriel da Cachoeira": {
+   "pm": 0.1,
+   "n": 1,
+   "nivel": "Boa"
+  },
   "São Sebastião do Uatumã": {
-   "pm": 10.2,
+   "pm": 10.1,
    "n": 3,
    "nivel": "Boa"
   },
   "Tabatinga": {
-   "pm": 22.3,
+   "pm": 11.2,
    "n": 1,
    "nivel": "Boa"
   },
   "Tapauá": {
-   "pm": 13.7,
+   "pm": 4.0,
    "n": 1,
    "nivel": "Boa"
   },
   "Tefé": {
-   "pm": 2.4,
+   "pm": 0.5,
    "n": 1,
    "nivel": "Boa"
   },
   "Uarini": {
-   "pm": 4.7,
+   "pm": 3.3,
    "n": 1,
    "nivel": "Boa"
   }
