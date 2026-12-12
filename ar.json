@@ -1,199 +1,199 @@
 {
- "quando": "2026-12-11T14:41",
+ "quando": "2026-12-12T05:55",
  "fonte": "PurpleAir (rede Selva/UEA)",
  "M": {
   "Anamã": {
-   "pm": 1.7,
+   "pm": 1.9,
    "n": 1,
    "nivel": "Boa"
   },
   "Autazes": {
-   "pm": 7.0,
+   "pm": 22.2,
    "n": 1,
    "nivel": "Boa"
   },
   "Barcelos": {
-   "pm": 10.1,
+   "pm": 10.0,
    "n": 1,
    "nivel": "Boa"
   },
   "Barreirinha": {
-   "pm": 27.5,
+   "pm": 32.6,
    "n": 1,
    "nivel": "Moderada"
   },
   "Boca do Acre": {
-   "pm": 39.0,
+   "pm": 59.5,
    "n": 2,
-   "nivel": "Moderada"
+   "nivel": "Ruim"
   },
   "Borba": {
-   "pm": 5.6,
+   "pm": 11.0,
    "n": 1,
    "nivel": "Boa"
   },
   "Canutama": {
-   "pm": 8.3,
+   "pm": 2.7,
    "n": 1,
    "nivel": "Boa"
   },
   "Carauari": {
-   "pm": 8.4,
+   "pm": 3.8,
    "n": 1,
    "nivel": "Boa"
   },
   "Careiro": {
-   "pm": 10.3,
+   "pm": 13.9,
    "n": 1,
    "nivel": "Boa"
   },
   "Careiro da Várzea": {
-   "pm": 5.8,
+   "pm": 16.0,
    "n": 1,
    "nivel": "Boa"
   },
   "Coari": {
-   "pm": 6.0,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Guajará": {
-   "pm": 3.7,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Humaitá": {
-   "pm": 15.2,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Ipixuna": {
-   "pm": 6.1,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Iranduba": {
-   "pm": 7.7,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Itacoatiara": {
-   "pm": 5.7,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Lábrea": {
-   "pm": 6.9,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Manaquiri": {
-   "pm": 31.3,
-   "n": 1,
-   "nivel": "Moderada"
-  },
-  "Manaus": {
-   "pm": 6.3,
-   "n": 11,
-   "nivel": "Boa"
-  },
-  "Manicoré": {
-   "pm": 28.2,
-   "n": 2,
-   "nivel": "Moderada"
-  },
-  "Maraã": {
-   "pm": 5.0,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Maués": {
-   "pm": 19.0,
-   "n": 2,
-   "nivel": "Boa"
-  },
-  "Nhamundá": {
-   "pm": 13.6,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Nova Olinda do Norte": {
-   "pm": 9.0,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Novo Airão": {
-   "pm": 5.1,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Novo Aripuanã": {
-   "pm": 12.9,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Parintins": {
-   "pm": 34.7,
-   "n": 3,
-   "nivel": "Moderada"
-  },
-  "Pauini": {
-   "pm": 3.2,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Presidente Figueiredo": {
-   "pm": 3.4,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Rio Preto da Eva": {
-   "pm": 6.3,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Santo Antônio do Içá": {
-   "pm": 6.8,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Silves": {
-   "pm": 5.9,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "São Gabriel da Cachoeira": {
-   "pm": 8.3,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "São Paulo de Olivença": {
-   "pm": 6.8,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "São Sebastião do Uatumã": {
-   "pm": 6.9,
-   "n": 3,
-   "nivel": "Boa"
-  },
-  "Tabatinga": {
-   "pm": 8.7,
-   "n": 1,
-   "nivel": "Boa"
-  },
-  "Tapauá": {
    "pm": 7.4,
    "n": 1,
    "nivel": "Boa"
   },
+  "Guajará": {
+   "pm": 7.1,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Humaitá": {
+   "pm": 15.1,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Ipixuna": {
+   "pm": 4.9,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Iranduba": {
+   "pm": 9.3,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Itacoatiara": {
+   "pm": 22.9,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Itapiranga": {
+   "pm": 63.6,
+   "n": 1,
+   "nivel": "Ruim"
+  },
+  "Lábrea": {
+   "pm": 3.8,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Manaquiri": {
+   "pm": 12.8,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Manaus": {
+   "pm": 16.1,
+   "n": 11,
+   "nivel": "Boa"
+  },
+  "Manicoré": {
+   "pm": 29.0,
+   "n": 2,
+   "nivel": "Moderada"
+  },
+  "Maraã": {
+   "pm": 4.9,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Maués": {
+   "pm": 28.8,
+   "n": 2,
+   "nivel": "Moderada"
+  },
+  "Nhamundá": {
+   "pm": 57.1,
+   "n": 1,
+   "nivel": "Ruim"
+  },
+  "Nova Olinda do Norte": {
+   "pm": 17.1,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Novo Airão": {
+   "pm": 10.4,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Novo Aripuanã": {
+   "pm": 11.0,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Parintins": {
+   "pm": 60.7,
+   "n": 3,
+   "nivel": "Ruim"
+  },
+  "Pauini": {
+   "pm": 6.0,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Presidente Figueiredo": {
+   "pm": 7.8,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Santo Antônio do Içá": {
+   "pm": 6.1,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Silves": {
+   "pm": 24.8,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "São Gabriel da Cachoeira": {
+   "pm": 3.4,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "São Paulo de Olivença": {
+   "pm": 1.6,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "São Sebastião do Uatumã": {
+   "pm": 12.6,
+   "n": 3,
+   "nivel": "Boa"
+  },
+  "Tabatinga": {
+   "pm": 3.8,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Tapauá": {
+   "pm": 8.1,
+   "n": 1,
+   "nivel": "Boa"
+  },
   "Tefé": {
-   "pm": 0.9,
+   "pm": 2.8,
    "n": 1,
    "nivel": "Boa"
   },
   "Uarini": {
-   "pm": 10.1,
+   "pm": 8.9,
    "n": 1,
    "nivel": "Boa"
   }
