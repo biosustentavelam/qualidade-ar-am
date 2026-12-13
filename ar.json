@@ -1,199 +1,199 @@
 {
- "quando": "2026-12-12T21:49",
+ "quando": "2026-12-13T11:29",
  "fonte": "PurpleAir (rede Selva/UEA)",
  "M": {
   "Anamã": {
-   "pm": 3.1,
+   "pm": 0.8,
    "n": 1,
    "nivel": "Boa"
   },
   "Autazes": {
-   "pm": 55.2,
+   "pm": 16.4,
    "n": 1,
-   "nivel": "Ruim"
+   "nivel": "Boa"
   },
   "Barcelos": {
-   "pm": 28.1,
+   "pm": 4.7,
    "n": 1,
-   "nivel": "Moderada"
+   "nivel": "Boa"
   },
   "Barreirinha": {
-   "pm": 50.0,
+   "pm": 20.6,
    "n": 1,
-   "nivel": "Moderada"
+   "nivel": "Boa"
   },
   "Boca do Acre": {
-   "pm": 69.2,
+   "pm": 45.0,
    "n": 2,
-   "nivel": "Ruim"
-  },
-  "Borba": {
-   "pm": 28.4,
-   "n": 1,
    "nivel": "Moderada"
   },
+  "Borba": {
+   "pm": 7.3,
+   "n": 1,
+   "nivel": "Boa"
+  },
   "Canutama": {
-   "pm": 7.0,
+   "pm": 4.6,
    "n": 1,
    "nivel": "Boa"
   },
   "Carauari": {
-   "pm": 8.0,
+   "pm": 9.6,
    "n": 1,
    "nivel": "Boa"
   },
   "Careiro": {
-   "pm": 43.3,
-   "n": 1,
-   "nivel": "Moderada"
-  },
-  "Careiro da Várzea": {
-   "pm": 44.5,
-   "n": 1,
-   "nivel": "Moderada"
-  },
-  "Coari": {
-   "pm": 8.1,
+   "pm": 9.7,
    "n": 1,
    "nivel": "Boa"
   },
-  "Guajará": {
+  "Careiro da Várzea": {
    "pm": 6.6,
    "n": 1,
    "nivel": "Boa"
   },
-  "Humaitá": {
-   "pm": 16.2,
+  "Coari": {
+   "pm": 7.7,
    "n": 1,
    "nivel": "Boa"
   },
+  "Guajará": {
+   "pm": 4.0,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Humaitá": {
+   "pm": 31.5,
+   "n": 1,
+   "nivel": "Moderada"
+  },
   "Ipixuna": {
-   "pm": 11.5,
+   "pm": 3.0,
+   "n": 1,
+   "nivel": "Boa"
+  },
+  "Iranduba": {
+   "pm": 4.1,
    "n": 1,
    "nivel": "Boa"
   },
   "Itacoatiara": {
-   "pm": 57.8,
+   "pm": 3.9,
    "n": 1,
-   "nivel": "Ruim"
+   "nivel": "Boa"
   },
   "Itapiranga": {
-   "pm": 113.8,
+   "pm": 17.8,
    "n": 1,
-   "nivel": "Muito Ruim"
+   "nivel": "Boa"
   },
   "Lábrea": {
-   "pm": 13.6,
+   "pm": 12.6,
    "n": 1,
    "nivel": "Boa"
   },
   "Manaquiri": {
-   "pm": 38.9,
+   "pm": 3.8,
    "n": 1,
-   "nivel": "Moderada"
+   "nivel": "Boa"
   },
   "Manaus": {
-   "pm": 35.8,
+   "pm": 5.4,
    "n": 10,
-   "nivel": "Moderada"
+   "nivel": "Boa"
   },
   "Manicoré": {
-   "pm": 29.9,
+   "pm": 40.4,
    "n": 2,
    "nivel": "Moderada"
   },
   "Maraã": {
-   "pm": 1.8,
+   "pm": 4.5,
    "n": 1,
    "nivel": "Boa"
   },
   "Maués": {
-   "pm": 86.0,
+   "pm": 7.1,
    "n": 2,
-   "nivel": "Muito Ruim"
+   "nivel": "Boa"
   },
   "Nhamundá": {
-   "pm": 20.2,
+   "pm": 24.8,
    "n": 1,
    "nivel": "Boa"
   },
   "Nova Olinda do Norte": {
-   "pm": 55.9,
+   "pm": 11.5,
    "n": 1,
-   "nivel": "Ruim"
+   "nivel": "Boa"
   },
   "Novo Airão": {
-   "pm": 12.9,
+   "pm": 5.1,
    "n": 1,
    "nivel": "Boa"
   },
   "Novo Aripuanã": {
-   "pm": 37.3,
+   "pm": 17.8,
    "n": 1,
-   "nivel": "Moderada"
+   "nivel": "Boa"
   },
   "Parintins": {
-   "pm": 66.2,
+   "pm": 10.7,
    "n": 3,
-   "nivel": "Ruim"
+   "nivel": "Boa"
   },
   "Pauini": {
-   "pm": 8.8,
+   "pm": 4.1,
    "n": 1,
    "nivel": "Boa"
   },
   "Presidente Figueiredo": {
-   "pm": 12.9,
+   "pm": 2.1,
    "n": 1,
    "nivel": "Boa"
   },
   "Rio Preto da Eva": {
-   "pm": 30.9,
+   "pm": 5.6,
    "n": 1,
-   "nivel": "Moderada"
+   "nivel": "Boa"
   },
   "Santo Antônio do Içá": {
-   "pm": 24.3,
+   "pm": 10.1,
    "n": 1,
    "nivel": "Boa"
   },
   "Silves": {
-   "pm": 52.6,
-   "n": 1,
-   "nivel": "Ruim"
-  },
-  "São Gabriel da Cachoeira": {
-   "pm": 5.4,
+   "pm": 4.9,
    "n": 1,
    "nivel": "Boa"
   },
-  "São Paulo de Olivença": {
-   "pm": 10.4,
+  "São Gabriel da Cachoeira": {
+   "pm": 6.7,
    "n": 1,
    "nivel": "Boa"
   },
   "São Sebastião do Uatumã": {
-   "pm": 39.1,
+   "pm": 4.3,
    "n": 3,
-   "nivel": "Moderada"
+   "nivel": "Boa"
   },
   "Tabatinga": {
-   "pm": 70.2,
+   "pm": 6.0,
    "n": 1,
-   "nivel": "Ruim"
+   "nivel": "Boa"
   },
   "Tapauá": {
-   "pm": 18.0,
+   "pm": 16.7,
    "n": 1,
    "nivel": "Boa"
   },
   "Tefé": {
-   "pm": 2.4,
+   "pm": 1.9,
    "n": 1,
    "nivel": "Boa"
   },
   "Uarini": {
-   "pm": 12.2,
+   "pm": 8.2,
    "n": 1,
    "nivel": "Boa"
   }
