@@ -1,24 +1,48 @@
-name: Qualidade do ar (a cada 30 min)
+name: Qualidade do ar e queimadas
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    # Reserva: o GitHub atrasa os horários. O disparo principal vem do agendador do Google.
+    - cron: "7,37 * * * *"
   workflow_dispatch:
+    inputs:
+      forcar:
+        description: "Atualizar mesmo que os dados sejam recentes"
+        type: boolean
+        default: false
 permissions:
   contents: write
+concurrency:
+  group: dados
+  cancel-in-progress: false
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      FORCAR: ${{ inputs.forcar }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python ar_purpleair.py
+      - name: Queimadas (INPE)
+        continue-on-error: true
+        run: python focos_inpe.py
+      - name: Qualidade do ar
+        id: ar
+        continue-on-error: true
+        run: python ar_purpleair.py
         env:
           PURPLEAIR_KEY: ${{ secrets.PURPLEAIR_KEY }}
-      - run: |
+      - name: Gravar os dados
+        run: |
           git config user.name "atualizacao-automatica"
           git config user.email "actions@users.noreply.github.com"
-          git add ar.json
-          git diff --cached --quiet || git commit -m "Atualiza qualidade do ar"
+          for f in ar.json sensores.json focos.json; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet || git commit -m "Atualiza qualidade do ar e queimadas"
           git push
+      - name: Avisar se a qualidade do ar falhou
+        if: steps.ar.outcome == 'failure'
+        run: exit 1
