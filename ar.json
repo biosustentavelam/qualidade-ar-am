@@ -1,65 +1,65 @@
 {
- "quando": "2026-12-26T11:50",
+ "quando": "2026-12-26T13:50",
  "fonte": "QUALIAR-UFAM e PurpleAir",
  "metodo": "correção EPA (Barkjohn et al., 2022), mediana dos sensores, Conama 506/2024",
  "M": {
   "Anamã": {
-   "pm": 3.9,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Atalaia do Norte": {
-   "pm": 1.1,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Autazes": {
-   "pm": 54.4,
-   "n": 1,
-   "nivel": "Ruim",
-   "fonte": "PurpleAir"
-  },
-  "Barcelos": {
-   "pm": 8.7,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Barreirinha": {
-   "pm": 25.5,
-   "n": 1,
-   "nivel": "Moderada",
-   "fonte": "PurpleAir"
-  },
-  "Benjamin Constant": {
-   "pm": 2.3,
-   "n": 2,
-   "nivel": "Boa",
-   "fonte": "QUALIAR-UFAM",
-   "quando": "2026-12-26T11:13"
-  },
-  "Boca do Acre": {
-   "pm": 30.8,
-   "n": 2,
-   "nivel": "Moderada",
-   "fonte": "PurpleAir"
-  },
-  "Borba": {
-   "pm": 12.6,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Canutama": {
    "pm": 4.2,
    "n": 1,
    "nivel": "Boa",
    "fonte": "PurpleAir"
   },
+  "Atalaia do Norte": {
+   "pm": 0.1,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Autazes": {
+   "pm": 77.6,
+   "n": 1,
+   "nivel": "Muito Ruim",
+   "fonte": "PurpleAir"
+  },
+  "Barcelos": {
+   "pm": 11.2,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Barreirinha": {
+   "pm": 25.4,
+   "n": 1,
+   "nivel": "Moderada",
+   "fonte": "PurpleAir"
+  },
+  "Benjamin Constant": {
+   "pm": 1.5,
+   "n": 2,
+   "nivel": "Boa",
+   "fonte": "QUALIAR-UFAM",
+   "quando": "2026-12-26T13:13"
+  },
+  "Boca do Acre": {
+   "pm": 36.8,
+   "n": 2,
+   "nivel": "Moderada",
+   "fonte": "PurpleAir"
+  },
+  "Borba": {
+   "pm": 21.1,
+   "n": 1,
+   "nivel": "Moderada",
+   "fonte": "PurpleAir"
+  },
+  "Canutama": {
+   "pm": 4.9,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
   "Carauari": {
-   "pm": 3.1,
+   "pm": 2.9,
    "n": 1,
    "nivel": "Boa",
    "fonte": "PurpleAir"
@@ -71,138 +71,144 @@
    "fonte": "PurpleAir"
   },
   "Careiro da Várzea": {
-   "pm": 1.5,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Coari": {
-   "pm": 5.3,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "QUALIAR-UFAM",
-   "quando": "2026-12-26T11:13"
-  },
-  "Eirunepé": {
-   "pm": 1.3,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Guajará": {
-   "pm": 2.2,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Humaitá": {
-   "pm": 12.8,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "QUALIAR-UFAM",
-   "quando": "2026-12-26T11:13"
-  },
-  "Ipixuna": {
-   "pm": 1.8,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Itacoatiara": {
-   "pm": 7.5,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "QUALIAR-UFAM",
-   "quando": "2026-12-26T11:13"
-  },
-  "Lábrea": {
-   "pm": 8.9,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Manaquiri": {
-   "pm": 8.8,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Manaus": {
-   "pm": 6.2,
-   "n": 10,
-   "nivel": "Boa",
-   "fonte": "QUALIAR-UFAM",
-   "quando": "2026-12-26T11:13"
-  },
-  "Manicoré": {
-   "pm": 13.0,
-   "n": 2,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Maraã": {
-   "pm": 1.8,
-   "n": 1,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Maués": {
-   "pm": 10.9,
-   "n": 2,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Nova Olinda do Norte": {
-   "pm": 23.4,
-   "n": 1,
-   "nivel": "Moderada",
-   "fonte": "PurpleAir"
-  },
-  "Novo Airão": {
-   "pm": 7.9,
-   "n": 2,
-   "nivel": "Boa",
-   "fonte": "PurpleAir"
-  },
-  "Novo Aripuanã": {
-   "pm": 15.4,
-   "n": 1,
-   "nivel": "Moderada",
-   "fonte": "PurpleAir"
-  },
-  "Parintins": {
-   "pm": 43.1,
-   "n": 2,
-   "nivel": "Moderada",
-   "fonte": "QUALIAR-UFAM",
-   "quando": "2026-12-26T11:13"
-  },
-  "Pauini": {
    "pm": 3.8,
    "n": 1,
    "nivel": "Boa",
    "fonte": "PurpleAir"
   },
-  "Rio Preto da Eva": {
-   "pm": 4.8,
+  "Coari": {
+   "pm": 5.7,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "QUALIAR-UFAM",
+   "quando": "2026-12-26T13:13"
+  },
+  "Eirunepé": {
+   "pm": 1.4,
    "n": 1,
    "nivel": "Boa",
    "fonte": "PurpleAir"
   },
-  "Santo Antônio do Içá": {
+  "Guajará": {
+   "pm": 2.5,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Humaitá": {
+   "pm": 14.1,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "QUALIAR-UFAM",
+   "quando": "2026-12-26T13:13"
+  },
+  "Ipixuna": {
+   "pm": 2.5,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Itacoatiara": {
+   "pm": 9.0,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "QUALIAR-UFAM",
+   "quando": "2026-12-26T13:13"
+  },
+  "Lábrea": {
+   "pm": 11.0,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Manaquiri": {
    "pm": 1.0,
    "n": 1,
    "nivel": "Boa",
    "fonte": "PurpleAir"
   },
+  "Manaus": {
+   "pm": 3.7,
+   "n": 11,
+   "nivel": "Boa",
+   "fonte": "QUALIAR-UFAM",
+   "quando": "2026-12-26T13:13"
+  },
+  "Manicoré": {
+   "pm": 15.2,
+   "n": 2,
+   "nivel": "Moderada",
+   "fonte": "PurpleAir"
+  },
+  "Maraã": {
+   "pm": 2.4,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Maués": {
+   "pm": 5.9,
+   "n": 2,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Nhamundá": {
+   "pm": 8.7,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Nova Olinda do Norte": {
+   "pm": 7.7,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Novo Airão": {
+   "pm": 3.8,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Novo Aripuanã": {
+   "pm": 20.7,
+   "n": 1,
+   "nivel": "Moderada",
+   "fonte": "PurpleAir"
+  },
+  "Parintins": {
+   "pm": 28.4,
+   "n": 2,
+   "nivel": "Moderada",
+   "fonte": "QUALIAR-UFAM",
+   "quando": "2026-12-26T13:13"
+  },
+  "Pauini": {
+   "pm": 3.7,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Rio Preto da Eva": {
+   "pm": 2.6,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
+  "Santo Antônio do Içá": {
+   "pm": 1.5,
+   "n": 1,
+   "nivel": "Boa",
+   "fonte": "PurpleAir"
+  },
   "Silves": {
-   "pm": 6.1,
+   "pm": 4.5,
    "n": 1,
    "nivel": "Boa",
    "fonte": "PurpleAir"
   },
   "São Gabriel da Cachoeira": {
-   "pm": 13.4,
+   "pm": 2.0,
    "n": 1,
    "nivel": "Boa",
    "fonte": "PurpleAir"
@@ -214,25 +220,25 @@
    "fonte": "PurpleAir"
   },
   "São Sebastião do Uatumã": {
-   "pm": 3.6,
+   "pm": 3.8,
    "n": 3,
    "nivel": "Boa",
    "fonte": "PurpleAir"
   },
   "Tabatinga": {
-   "pm": 7.1,
+   "pm": 2.8,
    "n": 1,
    "nivel": "Boa",
    "fonte": "PurpleAir"
   },
   "Tapauá": {
-   "pm": 11.9,
+   "pm": 10.7,
    "n": 1,
    "nivel": "Boa",
    "fonte": "PurpleAir"
   },
   "Tefé": {
-   "pm": 3.8,
+   "pm": 4.7,
    "n": 2,
    "nivel": "Boa",
    "fonte": "PurpleAir"
